@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
   <head>
@@ -20,25 +19,26 @@
   <body>
     <main>
       <h1>Privacy Policy</h1>
-      <p><strong>Optimization Tools LLC</strong><br />Last updated: November 3, 2026</p>
+      <p><strong>Optimization Tools LLC</strong><br />Last updated: November 10, 2026</p>
 
-      <p>This policy describes how the Investment Optimization app handles information. Account sync is optional; the app can be used without creating an account.</p>
+      <p>This policy describes how the Investor Ledger app handles information. Account sync is optional; the app can be used without creating an account.</p>
 
       <h2>Information stored on your device</h2>
-      <p>Information you enter or import—such as portfolio holdings, account names, activity and ledger records, saved analyses, settings, and attached receipt or statement files—is stored locally on your device. If you do not sign in, this app data is not uploaded to our cloud account-sync service.</p>
+      <p>Information you enter or import—such as portfolio holdings, account names, activity and ledger records, saved analyses, settings, and attached receipt or statement files—is stored locally on your device and encrypted at rest by the app. If you do not sign in, this app data is not uploaded to our cloud account-sync service.</p>
 
       <h2>Optional account and cloud sync</h2>
-      <p>If you create an account, Supabase Auth processes your email address and account identifier to send sign-in links and maintain your session. When you are signed in, the app can sync your portfolio and ledger records, saved analyses and settings, and any receipt or statement photos or documents attached to those records to our Supabase project. We use this information to provide account access, cloud backup, and sync across your devices.</p>
-      <p>The attachment bucket is private, and database and storage access rules restrict each signed-in account to its own records and files. Cloud data is not end-to-end encrypted. Optimization Tools LLC project administrators can access cloud copies. Do not sync a document if you are not comfortable storing it in this cloud service.</p>
-      <p>Signing out stops sync on that device but does not delete the cloud copy. You can choose <strong>Delete account and cloud data</strong> in the Account tab to delete the Supabase account, synced database record, and attached cloud files. A copy of app data already stored on your device remains there after account deletion. Supabase may retain limited operational logs or backups under its own retention practices.</p>
+      <p>If you create an account, Supabase Auth processes your email address and password credentials to authenticate you and maintain your session. Password credentials are managed by Supabase Auth and are not stored in the app's portfolio or ledger data. Supabase may send email for new-account verification or password recovery; routine password sign-in does not send a sign-in link. When you are signed in, the app can sync your portfolio and ledger records, saved analyses and settings, and any receipt or statement photos or documents attached to those records to our Supabase project. We use this information to provide account access, cloud backup, and sync across your devices.</p>
+      <p>Before upload, the app encrypts synced records and attached files on your device using AES-256-GCM. The encryption key is kept in the device's secure storage and is wrapped by a randomly generated recovery code when stored with the cloud backup. An already-unlocked device can replace that code; the old code stops working only after the cloud backup confirms the replacement. Supabase and Optimization Tools LLC project administrators cannot decrypt the synced record contents or file contents. You enter the recovery code once to unlock the backup on a new device, not each time you view a transaction photo. Keep the active recovery code somewhere safe: we cannot reveal or reset it, and the encrypted backup cannot be recovered if the code and all unlocked devices are lost.</p>
+      <p>Supabase still processes your sign-in email and account ID and can see sync metadata such as revision, timestamps, ciphertext sizes, and file-object metadata. Local app data and saved attachments are also encrypted at rest using a separate device-only key. Database and storage access rules restrict each signed-in account to its own cloud records and files.</p>
+      <p>Signing out stops sync on that device but does not delete the cloud copy. You can choose <strong>Delete account and cloud data</strong> in the Account tab to delete the Supabase account, synced database record, and attached cloud files. A copy of app data already stored on your device remains there after account deletion. Supabase may retain operational logs and backups according to its own retention practices; backups made before an existing account's migration may retain the older plaintext copy until those backups expire.</p>
 
       <h2>Receipt and statement scanning</h2>
-      <p>Text recognition for receipts and statements runs on your device using Apple Vision on iOS or Google ML Kit on Android. Scans are not sent to a paid AI or OCR service. If you sign in, attached source photos or documents are included in cloud sync as described above.</p>
+      <p>Receipt and statement scans are encrypted in the app before processing, then read on your device using Apple Vision on iOS or Google ML Kit on Android. Scan images are decrypted in memory for OCR and are not sent to a paid AI or OCR service. When a statement scan creates an account, the app stores the financial institution name and only the last four digits it can read as account metadata; it does not save the full number in that account record. Original photos or documents remain in the photo library or file location they came from, and exported copies are outside the app's encryption. Saved scan copies are encrypted on your device and, if you sign in, included in cloud sync as described above.</p>
 
       <h2>Other service providers and data</h2>
       <ul>
         <li><strong>Supabase</strong> provides optional account authentication, database hosting, and private file storage for cloud sync. See the <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>.</li>
-        <li><strong>RevenueCat</strong> helps manage Pro subscription entitlements and processes purchase-related information for that purpose. Apple processes App Store payments; Optimization Tools LLC does not receive full payment-card details. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+        <li><strong>RevenueCat</strong> helps manage Pro subscription entitlements and processes purchase-related information for that purpose. Apple processes App Store payments; Optimization Tools LLC does not receive full App Store payment-card details. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
         <li>The app may request public U.S. inflation data from the U.S. Bureau of Labor Statistics using a fixed public series identifier. This request does not include your portfolio records or attached files.</li>
       </ul>
 
