@@ -221,12 +221,12 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   grid-template-columns: minmax(0, 1fr) minmax(280px, 0.72fr);
   align-items: center;
   gap: clamp(28px, 5vw, 58px);
-  overflow: hidden;
-  padding: clamp(28px, 5vw, 54px);
-  border: 1px solid rgba(143, 216, 168, 0.22);
-  border-radius: 28px;
-  background: linear-gradient(135deg, #192a43 0%, #142238 70%, #1b2b40 100%);
-  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.24);
+  overflow: visible;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 .app-showcase h2 { margin: 0 0 14px; color: #fff; font-size: clamp(2rem, 4vw, 3rem); }
 .app-tagline { margin: 0 0 10px; color: var(--mint); font-size: clamp(18px, 2vw, 21px); font-weight: 650; }
@@ -240,11 +240,11 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   justify-self: center;
   padding: 0;
   border: 0;
-  border-radius: 26px;
+  border-radius: 0;
   background: transparent;
   box-shadow: none;
 }
-.app-preview img { width: 100%; height: auto; border-radius: 26px; }
+.app-preview img { width: 100%; height: auto; border-radius: 0; }
 
 .site-footer {
   display: flex;
