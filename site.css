@@ -115,7 +115,7 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   padding-bottom: clamp(44px, 6vw, 68px);
   text-align: center;
 }
-.hero-logo { width: min(100%, 230px); height: auto; margin: 0 auto 24px; mix-blend-mode: lighten; }
+.hero-logo { width: min(100%, 440px); height: auto; margin: 0 auto 24px; mix-blend-mode: lighten; }
 .hero h1, .page-intro h1 {
   max-width: 880px;
   margin: 0 auto 20px;
@@ -321,7 +321,7 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   .brand-name strong { font-size: 13px; }
   .site-nav { gap: 2px; }
   .site-nav a { padding: 7px 8px; font-size: 12px; }
-  .hero-logo { width: 190px; margin-bottom: 17px; }
+  .hero-logo { width: min(100%, 300px); margin-bottom: 20px; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .hero-actions .button { width: 100%; }
   .subject-list { grid-template-columns: 1fr; }
