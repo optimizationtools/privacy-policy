@@ -115,7 +115,7 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   padding-bottom: clamp(44px, 6vw, 68px);
   text-align: center;
 }
-.hero-logo { width: min(100%, 230px); height: auto; margin: 0 auto 24px; }
+.hero-logo { width: min(100%, 230px); height: auto; margin: 0 auto 24px; mix-blend-mode: lighten; }
 .hero h1, .page-intro h1 {
   max-width: 880px;
   margin: 0 auto 20px;
