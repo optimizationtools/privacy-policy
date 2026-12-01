@@ -115,7 +115,30 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   padding-bottom: clamp(44px, 6vw, 68px);
   text-align: center;
 }
-.hero-logo { width: min(100%, 230px); height: auto; margin: 0 auto 24px; mix-blend-mode: lighten; }
+.hero-brand {
+  width: min(100%, 720px);
+  margin: 0 auto clamp(30px, 4vw, 46px);
+  color: #fff;
+  text-align: center;
+}
+.hero-brand-name {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: clamp(17px, 3vw, 28px);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.hero-brand-art { display: block; width: min(100%, 640px); height: auto; margin: 0 auto; overflow: visible; }
+.brand-white { fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.brand-white .brand-question { fill: #fff; stroke: none; font-family: Arial, sans-serif; font-size: 116px; font-weight: 300; }
+.brand-infinity { stroke-width: 5; }
+.brand-grid { fill: #fff; }
+.brand-growth { color: var(--mint); fill: none; stroke: var(--mint); stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+.brand-growth .brand-dropper { fill: #25344a; stroke: #dce4ee; stroke-width: 3; }
+.brand-growth .brand-dropper-detail { stroke: #aeb9c9; stroke-width: 2.5; }
 .hero h1, .page-intro h1 {
   max-width: 880px;
   margin: 0 auto 20px;
@@ -221,12 +244,12 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   grid-template-columns: minmax(0, 1fr) minmax(280px, 0.72fr);
   align-items: center;
   gap: clamp(28px, 5vw, 58px);
-  overflow: hidden;
-  padding: clamp(28px, 5vw, 54px);
-  border: 1px solid rgba(143, 216, 168, 0.22);
-  border-radius: 28px;
-  background: linear-gradient(135deg, #192a43 0%, #142238 70%, #1b2b40 100%);
-  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.24);
+  overflow: visible;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 .app-showcase h2 { margin: 0 0 14px; color: #fff; font-size: clamp(2rem, 4vw, 3rem); }
 .app-tagline { margin: 0 0 10px; color: var(--mint); font-size: clamp(18px, 2vw, 21px); font-weight: 650; }
@@ -240,11 +263,11 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   justify-self: center;
   padding: 0;
   border: 0;
-  border-radius: 26px;
+  border-radius: 0;
   background: transparent;
   box-shadow: none;
 }
-.app-preview img { width: 100%; height: auto; border-radius: 26px; }
+.app-preview img { width: 100%; height: auto; border-radius: 0; }
 
 .site-footer {
   display: flex;
@@ -321,7 +344,8 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
   .brand-name strong { font-size: 13px; }
   .site-nav { gap: 2px; }
   .site-nav a { padding: 7px 8px; font-size: 12px; }
-  .hero-logo { width: 190px; margin-bottom: 17px; }
+  .hero-brand { width: 100%; margin-bottom: 30px; }
+  .hero-brand-name { font-size: clamp(14px, 4.5vw, 19px); letter-spacing: 0.11em; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .hero-actions .button { width: 100%; }
   .subject-list { grid-template-columns: 1fr; }
