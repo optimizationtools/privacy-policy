@@ -238,13 +238,13 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.03em; }
 .app-preview {
   width: min(100%, 340px);
   justify-self: center;
-  padding: 9px;
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 0;
+  border: 0;
   border-radius: 26px;
-  background: #fff;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+  background: transparent;
+  box-shadow: none;
 }
-.app-preview img { width: 100%; height: auto; border-radius: 19px; }
+.app-preview img { width: 100%; height: auto; border-radius: 26px; }
 
 .site-footer {
   display: flex;
